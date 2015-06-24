@@ -12,11 +12,11 @@ Profile page data:
 <li>Bike shops along route</ul>
 
 2. User-generated data
-* Route video
-* Route photo gallery
-* User alerts
-* Message board
+<ul><li>Route video
+<li>Route photo gallery
+<li>User alerts
+<li>Message board</ul>
 
 3. Public data (possibly dynamic)
-* Traffic volume on route
-* History of bike accidents
+<ul><li>Traffic volume on route
+<li>History of bike accidents</ul>
