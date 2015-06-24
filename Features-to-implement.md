@@ -3,13 +3,13 @@ Welcome to the cycleready-web wiki!
 Profile page data:
 
 1. Static data
-* Route sketch
-* Bike lanes
-* Route description
-* Route elevation
-* Route distance
-* Bike resources along route
-* Bike shops along route
+<ul><li>Route sketch
+<li>Bike lanes
+<li>Route description
+<li>Route elevation
+<li>Route distance
+<li>Bike resources along route
+<li>Bike shops along route</ul>
 
 2. User-generated data
 * Route video
